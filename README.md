@@ -172,10 +172,11 @@ Government agencies and researchers can validate historical flood data using the
 
 # 👥 Team Members
 
-- **chunduru mohan rao** – Team Lead
-- **Tummala sunil**
-- **venkatrao paladugu**
-
+- **Majji Amitha** – Team Lead
+- **Abhiram Allamsetti**
+- **Amartej Reddy**
+- **Kollu Santhi Kumari**
+- **Sagi Sudharsanamraju**
 ---
 
 # 🎓 Internship
